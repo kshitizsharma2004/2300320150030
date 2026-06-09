@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.env.local
+stage1/creds.json
+*.tsbuildinfo
+dist/
